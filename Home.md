@@ -1,4 +1,4 @@
-## Proect Idea 
+## Project Idea 
 Everybody in his life passed tests. Idea of the project is to make this process comfortable, interesting and productive.
 
 ## Frameworks/Tools to be used:
