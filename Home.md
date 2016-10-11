@@ -10,17 +10,13 @@ Everybody in his life passed tests. Idea of the project is to make this process 
 6.WPF
 7.Git
 
-## 4.	Business requirements
+## 4.	Application features
 
 * 	You are able to pass tests, save results of passed tests.
 * 	You have general rating among other students by level of English knowledge.
-* 	You have rating by level of English knowledge on specific theme.
+* 	You have rating by level of English knowledge on specific theme (grammar, tenses, vocabulary).
 * 	By passing tests you achieve some level of English.
 * 	You may repass tests (turn the best result).
-* 	Admin  :
-* 	 ability to add ,edit, delete tests
-* 	Tests are added by diff level
 * 	Questions in test relate to different themes
-* 	Ability to view rating on different topics(grammar, tenses, vocabulary)
 
 
