@@ -1,1 +1,1 @@
-![](https://lh3.googleusercontent.com/e40asV3FTTOmVj8kWYc3mPd5l1VTi2KTQJ9nO1DtNyhFzHQOwYHXp-8Px6k7ZpAedaxG4A=s162)
+![](https://pp.vk.me/c637116/v637116647/1253a/VELHGXUeNEU.jpg)![](https://lh3.googleusercontent.com/e40asV3FTTOmVj8kWYc3mPd5l1VTi2KTQJ9nO1DtNyhFzHQOwYHXp-8Px6k7ZpAedaxG4A=s162)
