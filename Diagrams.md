@@ -1,2 +1,2 @@
-![](https://pp.vk.me/c637116/v637116647/1253a/VELHGXUeNEU.jpg)![]
+![EntityClassDiagram](https://res-3.cloudinary.com/dnee4oq5n/image/upload/t_media_lib_thumb/v1476626983/EntityClassDiagram_ubywf4.jpg)![](https://pp.vk.me/c637116/v637116647/1253a/VELHGXUeNEU.jpg)![]
 Database Diagram
