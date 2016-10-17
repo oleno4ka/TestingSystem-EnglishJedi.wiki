@@ -31,4 +31,4 @@ Everybody in his life passed tests. Idea of the project is to make this process 
 *       You have some time span to pass test.
 * 	Questions in test relate to different themes    
 
-
+# Login: Admin Password: 123
