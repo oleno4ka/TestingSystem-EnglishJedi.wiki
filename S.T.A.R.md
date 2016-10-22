@@ -11,3 +11,32 @@ how to make it correct from the point of score counting.
  like TestCanvas,TestTabItem,NextButton and AnswerRadioButton from System.Windows,Controls 
 to have the opportunity to pass my models into the generated grid.
 4. **Result:** I have nice, usable program that enable to sum up user`s knowledge.
+
+
+## 2.
+1. **Situation:**
+2.  **Task:** 
+3. **Action:** 
+4. **Result:** 
+
+
+## 3.
+1. **Situation:**
+2.  **Task:** 
+3. **Action:** 
+4. **Result:** 
+
+
+
+## 4.
+1. **Situation:**
+2.  **Task:** 
+3. **Action:** 
+4. **Result:** 
+
+
+## 5.
+1. **Situation:**
+2.  **Task:** 
+3. **Action:** 
+4. **Result:** 
