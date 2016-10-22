@@ -23,7 +23,7 @@ should change it.
 4. **Result:** I reduce code repeat and code became more clear and understandable .
 
 
-## 3.To sum up user`s knowledge by theme required to change DataBase.
+## 3.To sum up user`s knowledge by theme I need to change DataBase.
 1. **Situation:** I need to check user`s knowledge by separate theme, there is 
 no table in database to save such results.
 2.  **Task:** Reorganize Question table and add QuestionTheme table. 
@@ -34,11 +34,15 @@ questions of tests by theme and count score to all Themes I used System.Linq.
 
 
 
-## 4.
-1. **Situation:**
-2.  **Task:** 
-3. **Action:** 
-4. **Result:** 
+## 4. Initialize whole list of tests in one time.
+1. **Situation:**To initialize list of tests I must initialize list of questions ,
+list of answers for each test, and list of marks for test, if user passed it.
+2.  **Task:** Write method that get all necessary information from data table using
+stored procedures.
+3. **Action:** I wrote necessary stored procedures and method GetAllTestForUserWithMarks
+that initialize whole list of tests in one time.
+4. **Result:** After user is loged, he has infomation about all available tests, 
+and information about his scores, if he passed some tests.
 
 
 ## 5.
