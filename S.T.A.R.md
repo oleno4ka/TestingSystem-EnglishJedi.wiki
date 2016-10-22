@@ -45,8 +45,10 @@ that initialize whole list of tests in one time.
 and information about his scores, if he passed some tests.
 
 
-## 5.
-1. **Situation:**
-2.  **Task:** 
-3. **Action:** 
-4. **Result:** 
+## 5. Create nice UI. Use Fonts.
+1. **Situation:** I attached new fonts to my app. I need to add them in the way, they
+will be saved in the App on other computers.
+2.  **Task:** Find the way to save fonts.
+3. **Action:** I serf the Internet resouses, find how to attach fonts in the XAML files.
+I wrote style for each control that have new font.
+4. **Result:** Application has nice User Interface and Fonts.
