@@ -1,9 +1,13 @@
 # S.T.A.R
 
-### 1.Generating test-passing process dynamically in WPF
+### 1.Generating test-passing process dynamically in WPF. Pass my custom models to count right answers.
 1. **Situation:**I want to organize test-passing process in the way,
- that allow user to give one answer a time.
-2.  **Task:** Find information,how to generate WPF controls from code
+ that allow user to give one answer a time, don`t give the abbility to return to
+ previous answers and cheat.
+2.  **Task:** Find information,how to generate WPF controls from code, 
+how to make it correct from the point of score counting.
 3. **Action:** I find how to generate grids in the internet.I decided to create class
- TestStardedPage  and generate all controls there.
-4. **Result:** I have nice, usable program
+ TestStardedPage  and generate all controls there. Also, i inherit custom classes,
+ like TestCanvas,TestTabItem,NextButton and AnswerRadioButton from System.Windows,Controls 
+to have the opportunity to pass my models into the generated grid.
+4. **Result:** I have nice, usable program that enable to sum up user`s knowledge.
