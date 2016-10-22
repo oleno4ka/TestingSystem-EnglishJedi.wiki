@@ -23,11 +23,14 @@ should change it.
 4. **Result:** I reduce code repeat and code became more clear and understandable .
 
 
-## 3.
-1. **Situation:**
-2.  **Task:** 
-3. **Action:** 
-4. **Result:** 
+## 3.To sum up user`s knowledge by theme required to change DataBase.
+1. **Situation:** I need to check user`s knowledge by separate theme, there is 
+no table in database to save such results.
+2.  **Task:** Reorganize Question table and add QuestionTheme table. 
+Separate and group questions by theme from list of tests.
+3. **Action:**  I change my database, add QuestionTheme table. To group all
+questions of tests by theme and count score to all Themes I used System.Linq.
+4. **Result:** User can sum up his knowledge by all separate themes, not only by tests. 
 
 
 
