@@ -13,11 +13,14 @@ to have the opportunity to pass my models into the generated grid.
 4. **Result:** I have nice, usable program that enable to sum up user`s knowledge.
 
 
-## 2.
-1. **Situation:**
-2.  **Task:** 
-3. **Action:** 
-4. **Result:** 
+## 2.Trying to reduce code repeat
+1. **Situation:** First, I wrote my program using SQLCommand and SqlConnection 
+in the repository. As long as all of these commands have the same body, and are
+ different only by parameters of command and stored procedure, I realize that I
+should change it.
+2.  **Task:** Rewrite repository in a way, that avoid code repeat.
+3. **Action:** I wrote SqlCommandWrapper class with generics ExecuteReaders methods and GenericRepository.
+4. **Result:** I reduce code repeat and code became more clear and understandable .
 
 
 ## 3.
