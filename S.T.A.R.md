@@ -1,6 +1,6 @@
 # S.T.A.R
 
-### 1.Generating test-passing process dynamically in WPF. Pass my custom models to count right answers.
+## 1.Generating test-passing process dynamically in WPF. Pass my custom models to count right answers.
 1. **Situation:**I want to organize test-passing process in the way,
  that allow user to give one answer a time, don`t give the abbility to return to
  previous answers and cheat.
